@@ -4,9 +4,9 @@ LibRealmInfo is a World of Warcraft addon library to provide information about r
 
 The following API methods are available:
 
-* [GetRealmInfo]()
-* [GetRealmInfoByName]()
-* [GetRealmInfoByUnit]() (WoW 6.x/Warlords of Draenor only)
+* [GetRealmInfo](https://github.com/Phanx/LibRealmInfo/wiki/API-GetRealmInfo)
+* [GetRealmInfoByName](https://github.com/Phanx/LibRealmInfo/wiki/API-GetRealmInfoByName)
+* [GetRealmInfoByUnit](https://github.com/Phanx/LibRealmInfo/wiki/API-GetRealmInfoByUnit) (WoW 6.x/Warlords of Draenor only)
 
 
 ## Finding realm IDs in WoW 5.x
