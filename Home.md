@@ -2,29 +2,16 @@ LibRealmInfo is a World of Warcraft addon library to provide information about r
 
      lib = LibStub("LibRealmInfo")
 
+See also:
+
+* [How to embed LibRealmInfo in your addon](https://github.com/Phanx/LibRealmInfo/wiki/Embedding)
+
 The following API methods are available:
 
-* [GetRealmInfo](https://github.com/Phanx/LibRealmInfo/wiki/API-GetRealmInfo)
-* [GetRealmInfoByName](https://github.com/Phanx/LibRealmInfo/wiki/API-GetRealmInfoByName)
-* [GetRealmInfoByUnit](https://github.com/Phanx/LibRealmInfo/wiki/API-GetRealmInfoByUnit) (WoW 6.x/Warlords of Draenor only)
-
-
-## Finding realm IDs in WoW 5.x
-
-On current 5.x live servers, realm IDs can be obtained for the player and the player's Battle.net friends using [BNGetToonInfo](http://wowpedia.org/API_BNGetToonInfo):
-
-    _, _, _, _, realmID = BNGetToonInfo(presenceID or toonID)
-
-or [BNGetFriendToonInfo](http://wowpedia.org/API_BNGetToonInfo):
-
-    _, _, _, _, realmID = BNGetFriendToonInfo(friendIndex, toonIndex)
-
-The player's own `presenceID` can be obtained using [BNGetInfo](http://wowpedia.org/API_BNGetInfo):
-
-    presenceID = BNGetInfo()
-
-These methods are only available while connected to Battle.net, and return no data on trial accounts, or on accounts for which Battle.net social features have been disabled via parental controls.
-
+* [GetRealmInfo](https://github.com/Phanx/LibRealmInfo/wiki/API#getrealminfo)
+* [GetRealmInfoByID](https://github.com/Phanx/LibRealmInfo/wiki/API#getrealminfobyid)
+* [GetRealmInfoByGUID](https://github.com/Phanx/LibRealmInfo/wiki/API#getrealminfobyguid)
+* [GetRealmInfoByUnit](https://github.com/Phanx/LibRealmInfo/wiki/API#getrealminfobyunit)
 
 ## Finding realm IDs in WoW 6.x
 
