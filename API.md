@@ -35,7 +35,7 @@ timezone, connectedRealmIDs, englishName, englishNameForAPI
 
 - English equivalent names are provided for Russian, Korean, and Taiwanese realms.
 
-### Note about Chinese realm data
+#### Note about Chinese realm data
 
 LibRealmInfo is currently missing information about connected realms in the Chinese region, and the information it does provide about Chinese realms may be incomplete or outdated. The Battle.net Developer API doesn't provide data about Chinese realms, so the Chinese realm data in LibRealmInfo was compiled manually, and has not been updated since 2014. If you can provide updated data, please open an issue or pull request!
 
